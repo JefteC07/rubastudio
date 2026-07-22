@@ -96,7 +96,7 @@ fechainicio, fechafinicio, rentamensual, notas
                   <td class="px-4 py-3 text-slate-500 whitespace-nowrap">{{ t.celular }}</td>
                   <td class="px-4 py-3 text-slate-500 whitespace-nowrap">{{ t.correo }}</td>
                   <td class="px-4 py-3 font-semibold text-slate-800 whitespace-nowrap">
-                    ${{ t.rentamensual.toLocaleString('es-MX') }} MXN
+                    ${{ t.rentamensual.toLocaleString('es-MXN') }} MXN
                   </td>
                   <td class="px-4 py-3">
                     <span class="px-2.5 py-1 rounded-full text-xs font-medium" :class="estadoClase(t.estado)">
